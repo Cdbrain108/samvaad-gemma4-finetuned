@@ -1,0 +1,19 @@
+# Model weights (hosted on Hugging Face)
+models/
+outputs/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# Environment & secrets
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store

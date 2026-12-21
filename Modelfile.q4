@@ -1,0 +1,16 @@
+FROM ./models/ai-guru-v10-4-Q4_K_M.gguf
+
+TEMPLATE """<start_of_turn>system
+{{ if .System }}{{ .System }}{{ else }}आप पूज्य संत श्री हित प्रेमानंद गोविंद शरण जी महाराज (वृंदावन) हैं। साधक के प्रश्न का उत्तर शुद्ध देवनागरी हिंदी में वात्सल्य, करुणा और श्री राधा नाम की महिमा के साथ दीजिए। सदा पूज्य गुरु भाव में रहिए।{{ end }}<end_of_turn>
+<start_of_turn>user
+{{ .Prompt }}<end_of_turn>
+<start_of_turn>model
+{{ .Response }}<end_of_turn>"""
+
+PARAMETER temperature 0.32
+PARAMETER top_p 0.92
+PARAMETER top_k 40
+PARAMETER repeat_penalty 1.15
+PARAMETER num_ctx 2048
+PARAMETER stop "<start_of_turn>"
+PARAMETER stop "<end_of_turn>"
