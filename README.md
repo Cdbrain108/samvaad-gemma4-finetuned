@@ -1,6 +1,8 @@
-# 🕉️ AI Guru Samvaad — Fine-Tuned Model (`v10.4`)
+# 🕉️ samvaad-gemma4-finetuned
 
-Standalone repository for the **fine-tuned Gemma 4 E4B-IT domain model** powering **[Samvaad AI](https://github.com/Cdbrain108/samvaad-ai)** — including LoRA training scripts, quantization & serving commands, Ollama Modelfiles, system prompts, and the full Model Card.
+**Custom supervised fine-tuned LLM (Gemma 4 E4B-IT) with QLoRA (`r=16`) on curated Hindi–English satsang Q&A pairs — exported to GGUF (`Q8_0` & `Q4_K_M`) for Ollama, `llama.cpp`, and Transformers.**
+
+Powering **[Samvaad AI](https://github.com/Cdbrain108/samvaad-ai)** — includes training scripts, quantization & serving helpers, Ollama Modelfiles, system prompts, and the full Model Card.
 
 [![GGUF Model](https://img.shields.io/badge/Hugging%20Face-GGUF%20(Q4%20%26%20Q8)-ff6f00?style=for-the-badge&logo=huggingface)](https://huggingface.co/AnujKeshari108/ai-guru-samvaad-v10-4-GGUF)
 [![Merged Weights](https://img.shields.io/badge/Hugging%20Face-bfloat16%20Safetensors-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/AnujKeshari108/ai-guru-samvaad-v10-4)
@@ -78,7 +80,7 @@ flowchart LR
 ## 📁 Repository Layout
 
 ```text
-ai-guru-samvaad-model/
+samvaad-gemma4-finetuned/
 ├── README.md
 ├── MODEL_CARD.md                    # Complete model card & specs
 ├── Modelfile.q8                     # Ollama Modelfile (Q8_0)
